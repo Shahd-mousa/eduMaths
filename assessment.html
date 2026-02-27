@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="assessment.title">EduMatch Assessment</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+  <main class="container fade-in">
+    <header style="margin-bottom: 2rem; display: flex; justify-content: flex-end;">
+      <button id="lang-toggle" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">
+        Language
+      </button>
+    </header>
+
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <h1 data-i18n="assessment.title">Find Your Learning Style</h1>
+      <p data-i18n="assessment.subtitle">Answer these quick questions to discover how you learn best.</p>
+    </div>
+
+    <form id="assessment-form" style="max-width: 800px; margin: 0 auto;">
+      <!-- 8 sample questions, each with 4 options -->
+      <div class="question">
+        <p data-i18n="assessment.q1">1. When learning a new concept, you prefer:</p>
+        <label><input type="radio" name="q0" value="visual" required /> <span data-i18n="assessment.q1.o1">Diagrams or
+            pictures</span></label>
+        <label><input type="radio" name="q0" value="auditory" /> <span data-i18n="assessment.q1.o2">Listening to an
+            explanation</span></label>
+        <label><input type="radio" name="q0" value="reading" /> <span data-i18n="assessment.q1.o3">Reading
+            text</span></label>
+        <label><input type="radio" name="q0" value="kinesthetic" /> <span data-i18n="assessment.q1.o4">Hands‑on
+            activity</span></label>
+      </div>
+      <div class="question">
+        <p data-i18n="assessment.q2">2. In a classroom, you sit:</p>
+        <label><input type="radio" name="q1" value="visual" required /> <span data-i18n="assessment.q2.o1">Near the
+            board</span></label>
+        <label><input type="radio" name="q1" value="auditory" /> <span data-i18n="assessment.q2.o2">Near the
+            speaker</span></label>
+        <label><input type="radio" name="q1" value="reading" /> <span data-i18n="assessment.q2.o3">With a
+            notebook</span></label>
+        <label><input type="radio" name="q1" value="kinesthetic" /> <span data-i18n="assessment.q2.o4">In a space where
+            you can move</span></label>
+      </div>
+      <div class="question">
+        <p data-i18n="assessment.q3">3. When remembering a phone number, you:</p>
+        <label><input type="radio" name="q2" value="visual" required /> <span data-i18n="assessment.q3.o1">Visualize the
+            digits</span></label>
+        <label><input type="radio" name="q2" value="auditory" /> <span data-i18n="assessment.q3.o2">Say it out loud
+            repeatedly</span></label>
+        <label><input type="radio" name="q2" value="reading" /> <span data-i18n="assessment.q3.o3">Write it
+            down</span></label>
+        <label><input type="radio" name="q2" value="kinesthetic" /> <span data-i18n="assessment.q3.o4">Tap the rhythm on
+            a surface</span></label>
+      </div>
+      <div class="question">
+        <p data-i18n="assessment.q4">4. You enjoy learning best through:</p>
+        <label><input type="radio" name="q3" value="visual" required /> <span
+            data-i18n="assessment.q4.o1">Infographics</span></label>
+        <label><input type="radio" name="q3" value="auditory" /> <span
+            data-i18n="assessment.q4.o2">Podcasts</span></label>
+        <label><input type="radio" name="q3" value="reading" /> <span
+            data-i18n="assessment.q4.o3">Articles</span></label>
+        <label><input type="radio" name="q3" value="kinesthetic" /> <span data-i18n="assessment.q4.o4">Interactive
+            simulations</span></label>
+      </div>
+      <div class="question">
+        <p data-i18n="assessment.q5">5. When studying, you prefer:</p>
+        <label><input type="radio" name="q4" value="visual" required /> <span data-i18n="assessment.q5.o1">Color‑coded
+            notes</span></label>
+        <label><input type="radio" name="q4" value="auditory" /> <span data-i18n="assessment.q5.o2">Recorded
+            lectures</span></label>
+        <label><input type="radio" name="q4" value="reading" /> <span
+            data-i18n="assessment.q5.o3">Textbooks</span></label>
+        <label><input type="radio" name="q4" value="kinesthetic" /> <span data-i18n="assessment.q5.o4">Lab
+            experiments</span></label>
+      </div>
+      <div class="question">
+        <p data-i18n="assessment.q6">6. You remember directions by:</p>
+        <label><input type="radio" name="q5" value="visual" required /> <span data-i18n="assessment.q6.o1">Visual
+            maps</span></label>
+        <label><input type="radio" name="q5" value="auditory" /> <span data-i18n="assessment.q6.o2">Verbal
+            instructions</span></label>
+        <label><input type="radio" name="q5" value="reading" /> <span data-i18n="assessment.q6.o3">Written
+            directions</span></label>
+        <label><input type="radio" name="q5" value="kinesthetic" /> <span data-i18n="assessment.q6.o4">Walking the
+            route</span></label>
+      </div>
+      <div class="question">
+        <p data-i18n="assessment.q7">7. In a video tutorial, you focus on:</p>
+        <label><input type="radio" name="q6" value="visual" required /> <span data-i18n="assessment.q7.o1">Visual
+            demonstrations</span></label>
+        <label><input type="radio" name="q6" value="auditory" /> <span
+            data-i18n="assessment.q7.o2">Narration</span></label>
+        <label><input type="radio" name="q6" value="reading" /> <span
+            data-i18n="assessment.q7.o3">Subtitles</span></label>
+        <label><input type="radio" name="q6" value="kinesthetic" /> <span data-i18n="assessment.q7.o4">Trying the steps
+            yourself</span></label>
+      </div>
+      <div class="question">
+        <p data-i18n="assessment.q8">8. When solving a problem, you first:</p>
+        <label><input type="radio" name="q7" value="visual" required /> <span data-i18n="assessment.q8.o1">Sketch a
+            diagram</span></label>
+        <label><input type="radio" name="q7" value="auditory" /> <span data-i18n="assessment.q8.o2">Talk it
+            through</span></label>
+        <label><input type="radio" name="q7" value="reading" /> <span data-i18n="assessment.q8.o3">Write down
+            possibilities</span></label>
+        <label><input type="radio" name="q7" value="kinesthetic" /> <span data-i18n="assessment.q8.o4">Manipulate
+            objects</span></label>
+      </div>
+
+      <div style="text-align: center; margin-top: 2rem;">
+        <button type="submit" class="btn" style="padding: 1rem 3rem; font-size: 1.2rem;"
+          data-i18n="assessment.submit">Get Recommendation</button>
+      </div>
+    </form>
+  </main>
+  <script type="module" src="/src/assessment.js"></script>
+</body>
+
+</html>
