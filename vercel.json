@@ -1,7 +1,0 @@
-{
-  "outputDirectory": "dist",
-  "rewrites": [
-    { "source": "/assessment", "destination": "/assessment.html" },
-    { "source": "/recommendation", "destination": "/recommendation.html" }
-  ]
-}
